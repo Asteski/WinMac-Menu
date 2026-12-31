@@ -99,7 +99,7 @@ Go to the [WinMac Menu GitHub releases](https://github.com/Asteski/WinMac-Menu/r
 </details>
 
 <details>
-<summary><strong>Download portable version from GitHub</strong></summary>
+<summary><strong>Download a portable version from GitHub</strong></summary>
 <br/>
 
 Go to the [WinMac Menu GitHub releases](https://github.com/Asteski/WinMac-Menu/releases), scroll down and select **Assets** to reveal the archive .zip files, and choose the one that matches your architecture.
