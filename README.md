@@ -25,10 +25,21 @@
   <img alt="Downloads (latest release)" src="https://img.shields.io/github/downloads/Asteski/WinMac-Menu/latest/total">
 </p>
 
-### Windows 11:
-![WinMacMenu screenshot from Windows 11 with WinUI3 menu](img/winmacmenu-demo-11.png)
-### Windows 10:
-![WinMacMenu screenshot from Windows 10 with Win32 menu](img/winmacmenu-demo-10.png)
+<h3 align="center">
+  <span>Windows 11</span>
+</h3>
+
+<p align="center">
+  <img alt="Windows 11" src="https://raw.githubusercontent.com/Asteski/WinMac-Menu/refs/heads/main/img/winmacmenu-demo-11.png">
+</p>
+
+<h3 align="center">
+  <span>Windows 10</span>
+</h3>
+
+<p align="center">
+  <img alt="Windows 10" src="https://raw.githubusercontent.com/Asteski/WinMac-Menu/refs/heads/main/img/winmacmenu-demo-10.png">
+</p>
 
 ## Features
 
@@ -54,12 +65,50 @@ _[Discover the range of possible use cases.](https://github.com/Asteski/WinMac-M
 - Large-menu highlight frame styles: background, border, or both
 - Optional file-type icons instead of thumbnails in generated submenus
 
-## Run
+## Installation
 
-**Quick Start**: By default, it's assigned to be triggered by clicking Start Menu button with middle-mouse or by clicking tray icon. [Discover different use cases.](https://github.com/Asteski/WinMac-Menu/wiki/Examples-of-use)
+For detailed installation instructions and system requirements, visit the [installation docs](https://github.com/Asteski/WinMac-Menu/wiki/Installation).
 
+But to get started quickly, choose one of the installation methods below:
 
-**Custom config**: Create a shortcut of `WinMacMenu.exe`, and use `--config <path>` in shortcut's _target_ property to point at a custom INI (single instance per INI path applies).
+<details>
+<summary><strong>Download the .exe file from GitHub</strong></summary>
+<br/>
+
+Go to the [WinMac Menu GitHub releases](https://github.com/Asteski/WinMac-Menu/releases), scroll down and select **Assets** to reveal the installation files, and choose the one that matches your architecture and install scope. For most devices, that would be _x64 per-user_.
+
+</details>
+
+<details>
+<summary><strong>WinGet</strong></summary>
+<br/>
+
+Download WinMac Menu from [WinGet](https://github.com/microsoft/winget-cli#installing-the-client). Updating WinMac Menu via winget will respect the current WinMac Menu installation scope. To install WinMac Menu, run the following command from the command line / PowerShell:
+
+- User scope installer (default)
+
+```powershell
+winget install Asteski.WinMacMenu -s winget
+```
+
+- Machine-wide scope installer
+
+```powershell
+winget install --scope machine Asteski.WinMacMenu -s winget
+```
+</details>
+
+## Quick Start
+
+Install the matching x64 or ARM64 package, or extract the complete portable ZIP.
+Launch WinMacMenu.exe. A fresh configuration runs in the background and shows a tray icon; the menu does not open automatically on first launch.
+Click the tray icon to show the menu. Right-click it and choose Settings to customize the app.
+Select Apply to save while keeping Settings open, or Save & Close when finished.
+The default controls also open the menu with a middle-click on the Start button. Windows-key and other Start-button triggers can be enabled in Settings.
+
+**Custom config**
+
+Create a shortcut of `WinMacMenu.exe`, and use `--config <path>` in shortcut's _target_ property to point at a custom INI (single instance per INI path applies).
 
 Examples:
 
