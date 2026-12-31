@@ -77,24 +77,17 @@ But to get started quickly, choose one of the installation methods below:
 
 Download WinMac Menu from [WinGet](https://github.com/microsoft/winget-cli#installing-the-client). Updating WinMac Menu via winget will respect the current WinMac Menu installation scope. To install WinMac Menu, run the following command from the command line / PowerShell:
 
-- User scope installer (default)
-
 ```powershell
 winget install Asteski.WinMacMenu -s winget
 ```
 
-- Machine-wide scope installer
-
-```powershell
-winget install --scope machine Asteski.WinMacMenu -s winget
-```
 </details>
 
 <details>
 <summary><strong>Download an installer from GitHub</strong></summary>
 <br/>
 
-Go to the [WinMac Menu GitHub releases](https://github.com/Asteski/WinMac-Menu/releases), scroll down and select **Assets** to reveal the installation files, and choose the one that matches your architecture.
+Go to the [WinMac Menu GitHub releases](https://github.com/Asteski/WinMac-Menu/releases), scroll down and select **Assets** to reveal the .exe installation files, and choose the one that matches your architecture.
 
 </details>
 
@@ -102,7 +95,7 @@ Go to the [WinMac Menu GitHub releases](https://github.com/Asteski/WinMac-Menu/r
 <summary><strong>Download a portable version from GitHub</strong></summary>
 <br/>
 
-Go to the [WinMac Menu GitHub releases](https://github.com/Asteski/WinMac-Menu/releases), scroll down and select **Assets** to reveal the archive .zip files, and choose the one that matches your architecture.
+Go to the [WinMac Menu GitHub releases](https://github.com/Asteski/WinMac-Menu/releases), scroll down and select **Assets** to reveal the .zip archive files, and choose the one that matches your architecture.
 
 </details>
 
