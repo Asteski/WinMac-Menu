@@ -72,14 +72,6 @@ For detailed installation instructions and system requirements, visit the [insta
 But to get started quickly, choose one of the installation methods below:
 
 <details>
-<summary><strong>Download the .exe file from GitHub</strong></summary>
-<br/>
-
-Go to the [WinMac Menu GitHub releases](https://github.com/Asteski/WinMac-Menu/releases), scroll down and select **Assets** to reveal the installation files, and choose the one that matches your architecture and install scope. For most devices, that would be _x64 per-user_.
-
-</details>
-
-<details>
 <summary><strong>WinGet</strong></summary>
 <br/>
 
@@ -96,6 +88,22 @@ winget install Asteski.WinMacMenu -s winget
 ```powershell
 winget install --scope machine Asteski.WinMacMenu -s winget
 ```
+</details>
+
+<details>
+<summary><strong>Download an installer from GitHub</strong></summary>
+<br/>
+
+Go to the [WinMac Menu GitHub releases](https://github.com/Asteski/WinMac-Menu/releases), scroll down and select **Assets** to reveal the installation files, and choose the one that matches your architecture.
+
+</details>
+
+<details>
+<summary><strong>Download portable version from GitHub</strong></summary>
+<br/>
+
+Go to the [WinMac Menu GitHub releases](https://github.com/Asteski/WinMac-Menu/releases), scroll down and select **Assets** to reveal the archive .zip files, and choose the one that matches your architecture.
+
 </details>
 
 ## Quick Start
